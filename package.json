@@ -3,6 +3,7 @@
   "version": "0.5.1",
   "description": "horizon cli",
   "type": "module",
+  "packageManager": "pnpm@10.33.1",
   "main": "index.js",
   "scripts": {
     "build": "tsc",
@@ -32,6 +33,7 @@
     "dotenv": "^16.0.3",
     "loading-cli": "^1.1.0",
     "md5": "^2.3.0",
+    "node-cron": "^4.6.0",
     "prompt-sync": "^4.2.0",
     "sync-input": "https://github.com/hyperskill/sync-input/archive/v1.tar.gz"
   }
